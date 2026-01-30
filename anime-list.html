@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品一覧 | AniListo</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <!-- Base CSS -->
+    <link rel="stylesheet" href="base.css">
+    <link rel="icon" href="favicon.png">
+</head>
+
+<body>
+
+    <!-- ナビゲーション -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-film"></i> AniListo
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">ホーム</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">作品一覧</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="anime-ranking.html">ランキング</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- メイン -->
+    <div class="container my-5">
+
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h1 class="fw-bold">作品一覧</h1>
+
+            <!-- スマホ用：絞り込みボタン -->
+            <button class="btn btn-outline-primary d-lg-none"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#filterOffcanvas">
+                <i class="bi bi-funnel"></i> 絞り込み
+            </button>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- PC用：サイドバー -->
+            <aside class="col-lg-3 d-none d-lg-block">
+                <div class="card">
+                    <div class="card-header fw-bold">
+                        絞り込み
+                    </div>
+                    <div class="card-body">
+
+                        <div class="mb-3">
+                            <label class="form-label">ジャンル</label>
+                            <select class="form-select">
+                                <option>すべて</option>
+                                <option>アクション</option>
+                                <option>ファンタジー</option>
+                                <option>恋愛</option>
+                                <option>SF</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">評価</label>
+                            <select class="form-select">
+                                <option>すべて</option>
+                                <option>★4以上</option>
+                                <option>★3以上</option>
+                            </select>
+                        </div>
+
+                        <button class="btn btn-primary w-100">
+                            適用
+                        </button>
+
+                    </div>
+                </div>
+            </aside>
+
+            <!-- 作品一覧 -->
+            <section class="col-lg-9">
+                <div class="row g-4">
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="card h-100">
+                            <img src="images/異世界の勇者 ～運命の旅路～.webp" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">異世界の勇者</h5>
+                                <p class="card-text small text-muted">ファンタジー</p>
+                                <a href="anime-detail.html" class="stretched-link"></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="card h-100">
+                            <img src="images/桜色の約束.webp" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">桜色の約束</h5>
+                                <p class="card-text small text-muted">恋愛</p>
+                                <a href="anime-detail.html" class="stretched-link"></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="card h-100">
+                            <img src="images/量子戦士クロノス.webp" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">量子戦士クロノス</h5>
+                                <p class="card-text small text-muted">SF</p>
+                                <a href="anime-detail.html" class="stretched-link"></a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Offcanvas（スマホ用フィルター） -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="filterOffcanvas">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">絞り込み</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+
+        <div class="offcanvas-body">
+
+            <div class="mb-3">
+                <label class="form-label">ジャンル</label>
+                <select class="form-select">
+                    <option>すべて</option>
+                    <option>アクション</option>
+                    <option>ファンタジー</option>
+                    <option>恋愛</option>
+                    <option>SF</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">評価</label>
+                <select class="form-select">
+                    <option>すべて</option>
+                    <option>★4以上</option>
+                    <option>★3以上</option>
+                </select>
+            </div>
+
+            <button class="btn btn-primary w-100">
+                適用
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
